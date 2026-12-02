@@ -17,8 +17,8 @@ def validar_numerico(df,list_cols):
             std = df[col].std()
             minimo = df[col].min()
             maximo = df[col].max()
-            LI = df[col].mean() - 1.96(np.std(df[col])/np.sqrt(df.shape[0]))
-            LS = df[col].mean() + 1.96(np.std(df[col])/np.sqrt(df.shape[0]))
+            LI = df[col].mean() - 1.96 * (np.std(df[col])/np.sqrt(df.shape[0]))
+            LS = df[col].mean() + 1.96 * (np.std(df[col])/np.sqrt(df.shape[0]))
             Q1 = df[col].quantile(.25)
             Q3 = df[col].quantile(.75)
             IQR = Q3 - Q1
